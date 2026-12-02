@@ -45,7 +45,7 @@ by cell using the '# %%' markers), or top to bottom as a single script.
 # which is a common way to work through a lab.
 
 
-LAB_FOLDER = r"G:\Other computers\STRIX\Downloads\TIME\Econ-5371-labs\Lab_2"
+LAB_FOLDER = r"C:\Users\loren\Downloads\TIME\Econ-5371-labs\Lab_2"
 
 import os
 

@@ -25,7 +25,7 @@ by cell using the '# %%' markers), or top to bottom as a single script.
 #
 # Step 2: Set the lab folder location.
 
-LAB_FOLDER = r"G:\Other computers\STRIX\Downloads\TIME\Econ-5371-labs\Lab_3"
+LAB_FOLDER = r"C:\Users\loren\Downloads\TIME\Econ-5371-labs\Lab_3"
 
 import os
 
